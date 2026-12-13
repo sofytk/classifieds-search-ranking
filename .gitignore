@@ -1,0 +1,6 @@
+catboost_info/
+packed_sample_submission.csv
+sample_submission.csv
+test.csv.gz
+train.csv.gz
+.DS_Store
